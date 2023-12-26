@@ -1,0 +1,2 @@
+
+哇！ 恭喜你发现了我的小日记！![](https://www.bing.com/images/search?view=detailV2&ccid=JwAcEP%2Fj&id=7E71393FF9F8D3674C4278D5CC464F07F7E40805&thid=OIP.JwAcEP_jPd0srVJ82aMY7gHaE8&mediaurl=https%3A%2F%2Fphoto.tuchong.com%2F1111309%2Ff%2F258343026.jpg&exph=801&expw=1200&q=%e8%8d%89%e5%b8%bd%e5%b1%b1+%e5%86%b0%e5%b2%9b&simid=608047677570165582&form=IRPRST&ck=4482A3C799B94A95878E7E106ED1CA3A&selectedindex=33&itb=0&ajaxhist=0&ajaxserp=0&vt=0&sim=11)
